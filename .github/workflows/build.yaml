@@ -1,0 +1,13 @@
+name: Build
+on:
+  push:
+    branches: [main]
+    paths: ["fotoarchiv/**"]
+  workflow_dispatch:
+jobs:
+  fotoarchiv:
+    permissions: {contents: read, packages: write}
+    uses: gregorwolf1973/ha-addons/.github/workflows/build-addon.yaml@main
+    with:
+      addon: "fotoarchiv"
+      image: "ghcr.io/gregorwolf1973/{arch}-addon-fotoarchiv"

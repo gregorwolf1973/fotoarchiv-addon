@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.66.1
+- Prebuilt images from GitHub Container Registry: installs and updates no
+  longer build locally.
+
 ## 0.66.0
 
 - **Schlagwort-Vorschläge in der eigenen Sprache:** Die Bilderkennung schlägt ihre 57 Schlagworte jetzt auf Englisch, Italienisch und Spanisch vor, wenn die Oberfläche so eingestellt ist – in der Suche, in der Einzelansicht und beim Übernehmen für viele Fotos (Issue #3). Übernommen wird das Schlagwort in dieser Sprache, z. B. „Comida“ statt „Essen“; auch „Alle Informationen in die Bilder schreiben“ schreibt in der Sprache dessen, der es auslöst. Bereits gespeicherte Schlagworte ändern sich nicht, und ein Vorschlag gilt als erledigt, wenn das Foto das Schlagwort in irgendeiner dieser Sprachen schon hat. Auf Deutsch bleibt alles wie bisher.
