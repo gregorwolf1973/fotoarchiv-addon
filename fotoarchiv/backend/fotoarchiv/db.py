@@ -320,4 +320,9 @@ class Database:
 
     def close(self):
         with self._lock:
+            try:
+                # WAL in die Hauptdatei übernehmen, damit nach dem Beenden keine große -wal-Datei bleibt
+                self._conn.execute("PRAGMA wal_checkpoint(TRUNCATE)")
+            except sqlite3.Error:
+                pass
             self._conn.close()
